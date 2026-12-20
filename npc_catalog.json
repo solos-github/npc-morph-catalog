@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "figures": [
+    {"id": "gordok", "name": "Gordok", "npc_id": 2161, "descriptor": 129046, "flags": 524, "files": [130036]},
+    {"id": "gwen", "name": "Gwen", "npc_id": 1496, "descriptor": 116377, "flags": 524, "files": [116759, 116760]},
+    {"id": "kaninchen", "name": "Kaninchen", "npc_id": 5893, "descriptor": 242529, "flags": 12, "files": [244908]},
+    {"id": "shelby", "name": "Shelby", "npc_id": 1545, "descriptor": 141379, "flags": 524, "files": [141995]},
+    {"id": "unsichtbar", "name": "Unsichtbar", "npc_id": 5917, "descriptor": 330807, "flags": 512, "files": []}
+  ]
+}
