@@ -27,6 +27,6 @@
 
 ## Verwendung
 
-**prinzipiell über die gwtoolbox einstellungen(settings) im Bereiuch Plugins**
-Ich habe ein Video hier hochgeladen, welches das denke ich ganz gut erklärt:
+**prinzipiell über die gwtoolbox einstellungen(settings) im Bereich Plugins**
+- Ich habe ein Video hier hochgeladen, welches das denke ich ganz gut erklärt:
 [https://studio.youtube.com/video/-H8e0g8yvl8/edit](https://youtu.be/-H8e0g8yvl8)
